@@ -1,0 +1,123 @@
+{
+ "problem": "B2",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "gemini:gemini-3.5-flash-lite",
+ "timestamp": "2026-12-26T17:16:22",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "N": 5,
+   "O": 7,
+   "D": 2,
+   "E": 8,
+   "G": 1,
+   "R": 3,
+   "A": 9,
+   "P": 4,
+   "H": 6
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": null,
+    "errors": [
+     "JSON schema error: model output does not match the schema: 1 validation error for IRModel\n  Invalid JSON: expected `,` or `]` at line 17 column 109 [type=json_invalid, input_value='{\\n  \"variables\": {\\n   ...,\\n    \"A >= H\"\\n  ]\\n}', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+    ]
+   },
+   {
+    "ir": {
+     "variables": {
+      "N": [
+       1,
+       9
+      ],
+      "O": [
+       1,
+       9
+      ],
+      "D": [
+       1,
+       9
+      ],
+      "E": [
+       1,
+       9
+      ],
+      "G": [
+       1,
+       9
+      ],
+      "R": [
+       1,
+       9
+      ],
+      "P": [
+       1,
+       9
+      ],
+      "A": [
+       1,
+       9
+      ],
+      "H": [
+       1,
+       9
+      ]
+     },
+     "all_different": [
+      [
+       "N",
+       "O",
+       "D",
+       "E",
+       "G",
+       "R",
+       "P",
+       "A",
+       "H"
+      ]
+     ],
+     "constraints": [
+      "N != 0",
+      "E != 0",
+      "G != 0",
+      "((1000*N + 100*O + 10*D + E) + (1000*E + 100*D + 10*G + E)) == (10000*G + 1000*R + 100*A + 10*P + H)",
+      "((1000*N + 100*O + 10*D + E) % 2) == 0",
+      "O > N",
+      "A >= N",
+      "A >= O",
+      "A >= D",
+      "A >= E",
+      "A >= G",
+      "A >= R",
+      "A >= P",
+      "A >= H"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "N": 5,
+    "O": 7,
+    "D": 2,
+    "E": 8,
+    "G": 1,
+    "R": 3,
+    "P": 4,
+    "A": 9,
+    "H": 6
+   }
+  }
+ },
+ "error": null,
+ "seconds": 9.7,
+ "llm_calls": 3
+}

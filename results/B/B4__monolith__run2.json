@@ -1,0 +1,23 @@
+{
+ "problem": "B4",
+ "pipeline": "monolith",
+ "run": 2,
+ "model": "gemini:gemini-3.5-flash-lite",
+ "timestamp": "2026-12-26T17:16:55",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Ivan": 17,
+   "Kateryna": 14,
+   "Taras": 7,
+   "Sofiia": 5
+  },
+  "objective": null
+ },
+ "trace": {
+  "reasoning": "Let the ages of Ivan, Kateryna, Taras, and Sofiia be I, K, T, and S respectively. Each age is a whole number between 1 and 30. 1. Kateryna is twice as old as Taras: K = 2T. 2. Ivan is 3 years older than Kateryna: I = K + 3 = 2T + 3. 3. Sofiia is the youngest. This means S < T, S < K, and S < I. Also S >= 1. 4. Their ages add up to 43: I + K + T + S = 43. Substitute I and K in terms of T: (2T + 3) + 2T + T + S = 43. 5T + S + 3 = 43. 5T + S = 40. Since S is the youngest and S >= 1, let's test possible values for T: If T = 7, then 5(7) + S = 40 => 35 + S = 40 => S = 5. Let's check the ages: T = 7, K = 2(7) = 14, I = 14 + 3 = 17, S = 5. Ages are: Ivan = 17, Kateryna = 14, Taras = 7, Sofiia = 5. Check conditions: 1. Kateryna (14) is twice as old as Taras (7)? Yes (14 = 2 * 7). 2. Ivan (17) is 3 years older than Kateryna (14)? Yes (17 = 14 + 3). 3. Sofiia (5) is the youngest? Yes (5 < 7, 14, 17). 4. Their ages add up to 43? 17 + 14 + 7 + 5 = 43. Yes. All conditions are satisfied, and all ages are between 1 and 30. If T = 8, 5(8) + S = 40 => S = 0, which violates S >= 1. If T = 6, 5(6) + S = 40 => S = 10, but then Sofiia (10) would be older than Taras (6), violating condition 3. Thus, the solution is unique."
+ },
+ "error": null,
+ "seconds": 4.6,
+ "llm_calls": 1
+}

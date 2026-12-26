@@ -1,0 +1,89 @@
+{
+ "problem": "B3",
+ "pipeline": "hybrid",
+ "run": 2,
+ "model": "gemini:gemini-3.5-flash-lite",
+ "timestamp": "2026-12-26T17:16:49",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Planning": "Mon morning",
+   "Design review": "Mon afternoon",
+   "Budget": "Tue morning",
+   "Hiring": "Tue afternoon",
+   "Security review": "Wed morning",
+   "Retro": "Wed afternoon"
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Planning": [
+       1,
+       6
+      ],
+      "Design_review": [
+       1,
+       6
+      ],
+      "Budget": [
+       1,
+       6
+      ],
+      "Hiring": [
+       1,
+       6
+      ],
+      "Security_review": [
+       1,
+       6
+      ],
+      "Retro": [
+       1,
+       6
+      ]
+     },
+     "all_different": [
+      [
+       "Planning",
+       "Design_review",
+       "Budget",
+       "Hiring",
+       "Security_review",
+       "Retro"
+      ]
+     ],
+     "constraints": [
+      "Retro == 6",
+      "(Planning - 1) // 2 == (Design_review - 1) // 2",
+      "Planning < Design_review",
+      "Budget % 2 == 1",
+      "(Security_review - 1) // 2 == (Budget - 1) // 2 + 1",
+      "(Hiring - 1) // 2 != 0",
+      "(Budget - 1) // 2 != (Planning - 1) // 2"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Planning": 1,
+    "Design_review": 2,
+    "Budget": 3,
+    "Hiring": 4,
+    "Security_review": 5,
+    "Retro": 6
+   }
+  }
+ },
+ "error": null,
+ "seconds": 1.7,
+ "llm_calls": 2
+}

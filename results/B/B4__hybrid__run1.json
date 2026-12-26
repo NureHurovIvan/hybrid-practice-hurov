@@ -1,0 +1,74 @@
+{
+ "problem": "B4",
+ "pipeline": "hybrid",
+ "run": 1,
+ "model": "gemini:gemini-3.5-flash-lite",
+ "timestamp": "2026-12-26T17:16:59",
+ "answer": {
+  "status": "unique",
+  "solution": {
+   "Ivan": 17,
+   "Kateryna": 14,
+   "Taras": 7,
+   "Sofiia": 5
+  },
+  "objective": null
+ },
+ "trace": {
+  "attempts": [
+   {
+    "ir": {
+     "variables": {
+      "Ivan": [
+       1,
+       30
+      ],
+      "Kateryna": [
+       1,
+       30
+      ],
+      "Taras": [
+       1,
+       30
+      ],
+      "Sofiia": [
+       1,
+       30
+      ]
+     },
+     "all_different": [
+      [
+       "Ivan",
+       "Kateryna",
+       "Taras",
+       "Sofiia"
+      ]
+     ],
+     "constraints": [
+      "Kateryna == 2 * Taras",
+      "Ivan == Kateryna + 3",
+      "Sofiia < Ivan",
+      "Sofiia < Kateryna",
+      "Sofiia < Taras",
+      "Ivan + Kateryna + Taras + Sofiia == 43"
+     ]
+    },
+    "errors": []
+   }
+  ],
+  "solver": {
+   "status": "unique",
+   "n_solutions": 1,
+   "objective": null,
+   "first_solution": {
+    "Ivan": 17,
+    "Kateryna": 14,
+    "Taras": 7,
+    "Sofiia": 5
+   }
+  }
+ },
+ "error": null,
+ "seconds": 9.1,
+ "llm_calls": 2
+}
